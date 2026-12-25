@@ -1,0 +1,15 @@
+{
+  "graph_revision": "bakery-v7",
+  "review_revision": "bakery-v7",
+  "nodes": ["price_math", "basket", "checkout", "newsletter", "invoice", "admin", "report"],
+  "changed": "price_math",
+  "edges": [
+    {"caller":"basket","callee":"price_math","confidence":"EXTRACTED","source":"basket.py:18"},
+    {"caller":"checkout","callee":"basket","confidence":"EXTRACTED","source":"checkout.py:22"},
+    {"caller":"checkout","callee":"price_math","confidence":"INFERRED","source":"checkout.py:11"},
+    {"caller":"invoice","callee":"price_math","confidence":"INFERRED","source":"plugins.json:4"},
+    {"caller":"admin","callee":"invoice","confidence":"EXTRACTED","source":"admin.py:7"},
+    {"caller":"basket","callee":"checkout","confidence":"EXTRACTED","source":"basket.py:27"},
+    {"caller":"report","callee":"basket","confidence":"EXTRACTED","source":"report.py:4"}
+  ]
+}
